@@ -117,4 +117,28 @@ To add a new object to the scene, follow the steps below:
 
 ## Adding a goal specification
 
+To add a goal specification, create a goal file, say `jsons/home_goals/goal1_milk_fridge.json`. Specify the declarative goal predicates as a list. Example shown below. The implementation of goal checking can be seen in the `checkGoal()` function in `src/utils.py`.
+```json
+{
+	"goals":[
+		{
+			"object": "milk",
+			"target": "fridge",
+			"state": "",
+			"position": "",
+			"tolerance": 0
+		},
+		{
+			"object": "fridge",
+			"target": "",
+			"state": "close",
+			"position": "",
+			"tolerance": 0
+		}
+	],
+	"text": "Put the milk carton inside the fridge.",
+	"goal-objects": ["milk", "fridge"]
+}
+```
+
 ## Visualizing datapoints
