@@ -13,6 +13,7 @@ This repository consists of the following wiki pages:
 1. [Environment Setup](https://github.com/reail-iitd/Robot-task-planning/wiki/Environment-Setup)
 2. [Working with the simulator](https://github.com/reail-iitd/Robot-task-planning/wiki/Working-with-the-simulator)
 3. [Creating the datatset](https://github.com/reail-iitd/Robot-task-planning/wiki/Creating-the-dataset)
+4. [Training your own models](https://github.com/reail-iitd/Robot-task-planning/wiki/Training-your-own-models)
 
 
 ## Directory Structure
