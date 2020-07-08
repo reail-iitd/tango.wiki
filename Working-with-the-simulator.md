@@ -152,11 +152,13 @@ python analyze.py  "runDatapoint('dataset/home/goal1-milk-fridge/world_home0/7')
 ```bash
 python analyze.py  "drawGraph('dataset/home/goal1-milk-fridge/world_home0/7')"
 ```
-A sample graph is shown [here](https://github.com/reail-iitd/Robot-task-planning/blob/master/figures/0.png).  The _agent node_ is shown in green, _tools_ is black and _{objects with states_ in red. The relations of _Close_ are shown in green (only populated for agent), _On_ in black, _Inside_ in red and _Stuck to_ in blue. The legend for node IDs to objects are given below:
+A sample graph is shown below.  The _agent node_ is shown in green, _tools_ is black and _{objects with states_ in red. The relations of _Close_ are shown in green (only populated for agent), _On_ in black, _Inside_ in red and _Stuck to_ in blue. The legend for node IDs to objects are given below:
 
 > **Home:** 0: floor, 1: walls, 2: door, 3: fridge, 4: cupboard, 5: husky, 6: table, 7: table2, 8: couch, 9: big-tray, 10: book, 11: paper, 12: paper2, 13: cube gray, 14: cube green, 15: cube red, 16: tray, 17: tray2, 18: light, 19: bottle blue, 20: bottle gray, 21: bottle red, 22: box, 23: apple, 24: orange, 25: banana, 26: chair, 27: ball, 28: stick, 29: dumpster, 30: milk, 31: shelf, 32: glue, 33: tape, 34: stool, 35: mop, 36: sponge, 37: vacuum, 38: dirt.
 
 > **Factory:** 0: floor warehouse, 1: 3D printer, 2: assembly station, 3: blow dryer, 4: board, 5: box, 6: brick, 7: coal, 8: crate green, 9: crate peach, 10: crate red, 11: cupboard, 12: drill, 13: gasoline, 14: generator, 15: glue, 16: hammer, 17: ladder, 18: lift, 19: long shelf, 20: mop, 21: nail, 22: oil, 23: paper, 24: part1, 25: part2, 26: part3, 27: platform, 28: screw, 29: screwdriver, 30: spraypaint, 31: stick, 32: stool, 33: table, 34: tape, 35: toolbox, 36: trolley, 37: wall warehouse, 38: water, 39: welder, 40: wood, 41: wood cutter, 42: worktable, 43: ramp, 44: husky, 45: tray.
+
+<img src="https://github.com/reail-iitd/Robot-task-planning/blob/master/figures/0.png" width="400" align="middle">
 
 3. To print the complete datapoint use the `printDatapoint()` method. An example is shown below.
 ```
