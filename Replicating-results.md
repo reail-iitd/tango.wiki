@@ -1,11 +1,11 @@
 This page explains how to replicate results in the Tango paper.
 
-**Prerequisite:** Follow the instructions on the [Environment Setup Page](https://github.com/reail-iitd/Robot-task-planning/wiki/Environment-Setup). You should also have all trained models stored in `./trained_models/home/` for home domain and `./trained_models/factory/` for factory domain. You may train your own models by following [this wiki](https://github.com/reail-iitd/Robot-task-planning/wiki/Training-your-own-models) or download pre-trained models from [here](https://drive.google.com/file/d/1nhhvoJqhktsoDnvgI0vO0kQizs-yV1tO/view?usp=sharing).
+**Prerequisite:** Follow the instructions on the [Environment Setup Page](https://github.com/reail-iitd/Robot-task-planning/wiki/Environment-Setup). You should also have all trained models stored in `./trained_models/home/` for home domain and `./trained_models/factory/` for factory domain. You may train your models by following [this wiki](https://github.com/reail-iitd/Robot-task-planning/wiki/Training-your-own-models) or download pre-trained models from [here](https://drive.google.com/file/d/1nhhvoJqhktsoDnvgI0vO0kQizs-yV1tO/view?usp=sharing).
 
 ## Evaluation Metrics
 
 We use two evaluation metrics:
-1. **Action Prediction Accuracy:** This is the fraction of tool interactions predicted by the model which matched the human demonstrated action `a` for a given state `s`.
+1. **Action Prediction Accuracy:** This is the fraction of tool interactions predicted by the model, which matched the human demonstrated action `a` for a given state `s`.
 2. **Plan Execution Accuracy:** This is the fraction of estimated plans that are successful, i.e., can be executed by the robot in simulation and attain the intended goal (with an upper bound of 50 actions in the plan). 
 
 These two metrics are calculated on the Test set and Generalization Test (GenTest) set.
@@ -17,6 +17,8 @@ Accuracy of any model can be obtained using the following command:
 ```bash
 $ python3 train.py $DOMAIN action $MODEL_NAME $EXEC_TYPE
 ```
+This command looks for the file in `trained_models/DOMAIN/MODEL_NAME_Trained.ckpt` if you are using a pretrained model, so make sure that the file corresponding to this command is present.
+
 Here DOMAIN can be home/factory.
 
 MODEL_NAME specifies the specific PyTorch model that you want to train. Look at `src/GNN/models.py` (ToolNet) or `src/GNN/action_models.py` (Tango) to specify the name. They are specified here for reference.
@@ -87,6 +89,5 @@ There are 9 test cases in the home domain and 8 in the factory domain. To obtain
 | **Unseen**                        | 4,9                         | 4,6
 | **Robust**                        | 7                           | 3
 | **Goal**                          | 6                           | 7.8
-
 
 
