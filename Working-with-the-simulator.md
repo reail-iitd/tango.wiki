@@ -46,7 +46,7 @@ For example, if you want to run the simulator with a custom plan specified in `j
 python3 husky_ur5.py --world jsons/home_worlds/world_home0.json --goal jsons/home_goals/goal2-fruits-cupboard.json --input jsons/input_home.json --diaply tp
 ```
 
-This command will open a OpenGL simulator window. Click on the window and press **G** to minimize the debugging windows. Use `mouse scroll` to zoom in or out, use `Ctrl+Scroll click` to pan and `Ctrl+Left click` to rotate the camera.
+This command will open a OpenGL simulator window. Click on the window and press **G** to minimize the debugging tabs. Use `mouse scroll` to zoom in or out, use `Ctrl+Scroll click` to pan and `Ctrl+Left click` to rotate the camera.
 
 Without the `--display tp` option, the simulator will save a sequence of first-person images in the `logs/` directory.
 
