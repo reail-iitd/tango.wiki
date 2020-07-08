@@ -16,7 +16,7 @@ To execute the website that is needed for data collection, use the following com
 ```bash
 $ python3 app.py --randomize
 ```
-The website can now be accessed by using the link (http://0.0.0.0:5000/).
+The website can now be accessed by using the link (http://0.0.0.0:5000/ on Mac OS/Linux or http://localhost:5000/ on Windows).
 For all the arguments that can be provided look at the help provided,
 
 ```bash
