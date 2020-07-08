@@ -14,6 +14,7 @@ For all the arguments that can be provided look at the help provided,
 $ python3 app.py --help
 ```
 
+[![Tutorial for Human Teachers](https://img.youtube.com/vi/1BBRPRDZeYA/0.jpg)](https://www.youtube.com/watch?v=1BBRPRDZeYA)
 
 ## Dataset
 
