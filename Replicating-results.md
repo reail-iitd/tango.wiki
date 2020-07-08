@@ -5,7 +5,8 @@ This page explains how to replicate results in the Tango paper.
 ## Evaluation Metrics
 
 We use two evaluation metrics:
-1. **Action Prediction Accuracy:** This is the fraction of tool interactions predicted by the model which matched the human demonstrated action $a^j_t$ for a given state $s^j_t$, and 
+1. **Action Prediction Accuracy:** This is the fraction of tool interactions predicted by the model which matched the human demonstrated action `a` for a given state `s`.
+2. **Plan Execution Accuracy:** This is the fraction of estimated plans that are successful, i.e., can be executed by the robot in simulation and attain the intended goal (with an upper bound of 50 actions in the plan). 
 
 ## Sample Commands
 
