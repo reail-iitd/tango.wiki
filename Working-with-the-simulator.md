@@ -36,9 +36,15 @@ Sample plan inputs for the simulator are encoded in `jsons/input_$DOMAIN.json` w
 
 ## Running the simulator
 
-To run a simulator with a world scene specification $SCENE_PATH and goal specification $GOAL_PATH, use the following command:
+To run a simulator with a world scene specification $SCENE_PATH, goal specification $GOAL_PATH and input plan $INPUT_PATH, use the following command:
 ```bash
-python3 husky_ur5.py --world $SCENE_PATH --goal $GOAL_PATH
+python3 husky_ur5.py --world $SCENE_PATH --goal $GOAL_PATH --input $INPUT_PATH
+```
+For example, if you want to run the simulator with a custom plan specified in `jsons/input_home.json` on world_home0 and goal of transporting fruits to cupboard, use the following command:
+```bash
+python3 husky_ur5.py --world jsons/home_worlds/world_home0.json --goal jsons/home_goals/goal2-fruits-cupboard.json --input jsons/input_home.json
+```
+
 
 ## Creating a datapoint manually
 
