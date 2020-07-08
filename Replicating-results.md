@@ -82,7 +82,7 @@ There are 9 test cases in the home domain and 8 in the factory domain. To obtain
 | Generalization Type               | Testcases in Home domain    | Testcases in Factory domain
 | --------------------------------- | --------------------------- | --------------------------- 
 | **Position**                      | 1,2                         | 8
-| **Alternate**                     | 3,5,8                       | 1,2
+| **Alternate**                     | 3,5,8                       | 1,2,5
 | **Unseen**                        | 4,9                         | 4,6
 | **Robust**                        | 7                           | 3
 | **Goal**                          | 6                           | 7.8
