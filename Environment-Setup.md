@@ -29,7 +29,7 @@ If you are using >=32GB RAM, graphics card with >=8GB GRAM and Windows 10 or abo
 
 1. **MacOS 10.14 or below:** You may get a multi-processing error for which you may add the following lines in _app.py_ after the line `inp = "jsons/input_home.json"`:
 ```python3
-mp.set_start_method('spawn') (for old mac os)
+mp.set_start_method('spawn')
 queue_from_webapp_to_simulator = mp.Queue()
 queue_from_simulator_to_webapp = mp.Queue()
 queue_for_error = mp.Queue()
