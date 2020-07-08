@@ -1,5 +1,18 @@
 This page gives tutorial on how to create the dataset using the crowd-sourcing application.
 
+## Setup Web Interface for Data Collection
+To execute the website that is needed for data collection, use the following command:
+```bash
+$ python3 app.py --randomize
+```
+The website can now be accessed by using the link (http://0.0.0.0:5000/ on MacOS/Linux or http://localhost:5000/ on Windows).
+For all the arguments that can be provided look at the help provided,
+
+```bash
+$ python3 app.py --help
+```
+
+
 ## Dataset
 
 Here is how the dataset structure should look like:
