@@ -90,4 +90,3 @@ There are 9 test cases in the home domain and 8 in the factory domain. To obtain
 | **Robust**                        | 7                           | 3
 | **Goal**                          | 6                           | 7.8
 
-
