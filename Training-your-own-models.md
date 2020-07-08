@@ -27,6 +27,8 @@ MODEL_NAME specifies the specific PyTorch model that you want to train. Look at 
 | **Final_Aseq_Action**              | - Temporal Action History
 | **Final_L_Action**                 | - Factored Likelihood
 
+This command will train MODEL_NAME on the training dataset for `NUM_EPOCHS` epochs specified in `src/GNN?CONSTANTS.py`. It will save a checkpoint file `trained_models/DOMAIN/MODEL_NAME_EPOCH.ckpt` after the `EPOCH` epoch. In the end, it will output the epoch (say `N`) corresponding to the maximum policy accuracy using early stopping criteria. Rename the `trained_models/DOMAIN/MODEL_NAME_N.ckpt` file to `trained_models/DOMAIN/MODEL_NAME_Trained.ckpt` for testing. You may delete the other checkpoint files.
+
 ## Sample Commands
 
 To train the best model in **home** domain:
