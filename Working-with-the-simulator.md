@@ -38,12 +38,17 @@ Sample plan inputs for the simulator are encoded in `jsons/input_$DOMAIN.json` w
 
 To run a simulator with a world scene specification $SCENE_PATH, goal specification $GOAL_PATH and input plan $INPUT_PATH, use the following command:
 ```bash
-python3 husky_ur5.py --world $SCENE_PATH --goal $GOAL_PATH --input $INPUT_PATH
+python3 husky_ur5.py --world $SCENE_PATH --goal $GOAL_PATH --input $INPUT_PATH --diplay tp
 ```
+
 For example, if you want to run the simulator with a custom plan specified in `jsons/input_home.json` on world_home0 and goal of transporting fruits to cupboard, use the following command:
 ```bash
-python3 husky_ur5.py --world jsons/home_worlds/world_home0.json --goal jsons/home_goals/goal2-fruits-cupboard.json --input jsons/input_home.json
+python3 husky_ur5.py --world jsons/home_worlds/world_home0.json --goal jsons/home_goals/goal2-fruits-cupboard.json --input jsons/input_home.json --diaply tp
 ```
+
+This command will open a OpenGL simulator window. Click on the window and press **G** to minimize the debugging windows. Use `mouse scroll` to zoom in or out, use `Ctrl+Scroll click` to pan and `Ctrl+Left click` to rotate the camera.
+
+Without the `--display tp` option, the simulator will save a sequence of first-person images in the `logs/` directory.
 
 
 ## Creating a datapoint manually
