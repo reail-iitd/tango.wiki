@@ -57,3 +57,7 @@ To find the plan execution accuracy on GenTest Set of trained **"- GGCN"** model
 ```
 python3 train.py home action Final_GGCN_Action generalization
 ```
+
+## Replicating the results table
+
+<img src="https://github.com/reail-iitd/Robot-task-planning/blob/master/figures/tango_table.png" width="900" align="middle">
