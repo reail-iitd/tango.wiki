@@ -1,6 +1,44 @@
 Tutorial on how to work with the simulator.
 
+**Prerequisite:** Follow the instructions on the [Environment Setup Page](https://github.com/reail-iitd/Robot-task-planning/wiki/Environment-Setup).
+
+## File Structure
+
+The simulator is all coded in `husky_ur5.py` which then interfaces with the web-app `app.py` to create a crowd-sourcing platform. However, in this wiki we only discuss how to work with the simulator. The goal specifications for $DOMAIN are encoded in `jsons/$DOMAIN_goals/*.json`. The scene specifications for $DOMAIN are encoded in `jsons/$DOMAIN_worlds/*.json`. The goal specifications are declarative and are encoded as a list of constraints that need to be valid. The scene specifications are encoded as a list of objects names with initial position, orientation and possible states (as a list of discrete positions and orientations).
+
+Sample plan inputs for the simulator are encoded in `jsons/input_$DOMAIN.json` which is a list of symbolic actions. A sample plan file is shown below.
+```json
+{
+	"actions":[
+		{
+			"name": "changeState",
+			"args": ["cupboard", "open"]
+		},
+		{
+			"name": "pickNplaceAonB",
+			"args": ["apple", "box"]
+		},
+		{
+			"name": "pickNplaceAonB",
+			"args": ["banana", "box"]
+		},
+		{
+			"name": "pickNplaceAonB",
+			"args": ["orange", "box"]
+		},
+		{
+			"name": "pickNplaceAonB",
+			"args": ["box", "cupboard"]
+		}
+	]
+}
+```
+
 ## Running the simulator
+
+To run a simulator with a world scene specification $SCENE_PATH and goal specification $GOAL_PATH, use the following command:
+```bash
+python3 husky_ur5.py --world $SCENE_PATH --goal $GOAL_PATH
 
 ## Creating a datapoint manually
 
