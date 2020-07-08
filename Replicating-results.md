@@ -60,4 +60,32 @@ python3 train.py home action Final_GGCN_Action generalization
 
 ## Replicating the results table
 
+We now describe how to replicate the below table given in the Tango paper.
+
 <img src="https://github.com/reail-iitd/Robot-task-planning/blob/master/figures/tango_table.png" width="900" align="middle">
+
+To replicate the _Action Prediction_ columns (action prediction accuracy), run the following commands for all models for both domains. The value in the table is the accuracy corresponding to the test set.
+```bash
+python3 train.py $DOMAIN action $MODEL_NAME accuracy
+```
+
+To replicate the _Plan Execution_ columns (plan execution accuracy on the Test set), run the following commands for all models for both domains. The value in the table is the fraction of `Correct` plans (the first number in the output triple).
+```bash
+python3 train.py $DOMAIN action $MODEL_NAME policy
+```
+
+To replicate the _Generalizaiton Plan Execution Accuracy_ columns (plan execution accuracy on the GenTest set), run the following commands for all models for both domains. The value in the table corresponding to the $DOMAIN is the fraction of `Correct` plans (the first number in the output triple).
+```bash
+python3 train.py $DOMAIN action $MODEL_NAME generalization
+```
+There are 9 test cases in the home domain and 8 in the factory domain. To obtain the table values corresponding to the different generalization types, take the average of the fraction of `Correct` plans corresponding to the test cases in both home and factory domains. For example, to calculate the **Position** accuracy take the average of the three numbers: fraction of correct plans in testcases 1 and 2 in home and testcase 8 in factory. Refer the table below for other generalization types.
+| Generalization Type               | Testcases in Home domain    | Testcases in Factory domain
+| --------------------------------- | --------------------------- | --------------------------- 
+| **Position**                      | 1,2                         | 8
+| **Alternate**                     | 3,5,8                       | 1,2
+| **Unseen**                        | 4,9                         | 4,6
+| **Robust**                        | 7                           | 3
+| **Goal**                          | 6                           | 7.8
+
+
+
