@@ -160,7 +160,8 @@ A sample graph is shown below.  The _agent node_ is shown in green, _tools_ is b
 <p align="center">
 <img src="https://github.com/reail-iitd/Robot-task-planning/blob/master/figures/0.png" width="500" align="middle">
 </p>
+
 3. To print the complete datapoint use the `printDatapoint()` method. An example is shown below.
-```
+```bash
 python analyze.py  "printDatapoint('dataset/home/goal1-milk-fridge/world_home0/7')"
 ```
