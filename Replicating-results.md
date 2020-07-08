@@ -10,7 +10,7 @@ We use two evaluation metrics:
 
 These two metrics are calculated on the Test set and GenTest set.
 
-## Determining the accuracy of a model
+## Determine the accuracy of a model
 
 Accuracy of any model can be obtained using the following command:
 
