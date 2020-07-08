@@ -8,7 +8,7 @@ We use two evaluation metrics:
 1. **Action Prediction Accuracy:** This is the fraction of tool interactions predicted by the model which matched the human demonstrated action `a` for a given state `s`.
 2. **Plan Execution Accuracy:** This is the fraction of estimated plans that are successful, i.e., can be executed by the robot in simulation and attain the intended goal (with an upper bound of 50 actions in the plan). 
 
-These two metrics are calculated on the Test set and GenTest set.
+These two metrics are calculated on the Test set and Generalization Test (GenTest) set.
 
 ## Determine the accuracy of a model
 
@@ -37,9 +37,9 @@ EXEC_TYPE can be as follows:
 
 | EXEC_TYPE                         | Meaning                     
 | --------------------------------- | --------------------------- 
-| **accuracy**                      | Determine the action prediction accuracy of the given model on the test set
-| **generalization**                | Calculate the plan execution accuracy of the given model on the generalization test set
-| **policy**                        | Calculate the plan execution accuracy of the given model on the test set
+| **accuracy**                      | Determine the action prediction accuracy of the given model on the Test set
+| **generalization**                | Calculate the plan execution accuracy of the given model on the GenTest set
+| **policy**                        | Calculate the plan execution accuracy of the given model on the Test set
 
 ## Sample Commands
 
