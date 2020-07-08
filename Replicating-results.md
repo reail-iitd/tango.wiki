@@ -17,7 +17,7 @@ Accuracy of any model can be obtained using the following command:
 ```bash
 $ python3 train.py $DOMAIN action $MODEL_NAME $EXEC_TYPE
 ```
-This command looks for the file in `trained_models/DOMAIN/MODEL_NAME_Trained.ckpt` if you are using a pretrained model, so make sure that the file corresponding to this command is present.
+This command looks for the file `trained_models/DOMAIN/MODEL_NAME_Trained.ckpt` if you are using a pre-trained model, so make sure that the file corresponding to this command is present.
 
 Here DOMAIN can be home/factory.
 
