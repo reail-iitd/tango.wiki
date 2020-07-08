@@ -8,11 +8,14 @@ To execute the website that is needed for data collection, use the following com
 $ python3 app.py --randomize
 ```
 The website can now be accessed by using the link (http://0.0.0.0:5000/ on MacOS/Linux or http://localhost:5000/ on Windows).
-For all the arguments that can be provided look at the help provided,
+For all the arguments that can be provided, look at the help description.
 
 ```bash
 $ python3 app.py --help
 ```
+The web-interface can now be used to create a dataset, wherein all datapoints would be saved in the `dataset/` directory.
+
+
 ## Tutorial for Human Teachers
 
 In order to familiarize the humans giving us the data for collection, a tutorial was constructed and is the first thing which is shown when the website is launched. These videos have been put in the `static/` folder in the repository. A sample video is shown below.
