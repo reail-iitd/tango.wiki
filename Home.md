@@ -14,6 +14,7 @@ This repository consists of the following wiki pages:
 2. [Working with the simulator](https://github.com/reail-iitd/Robot-task-planning/wiki/Working-with-the-simulator)
 3. [Creating the datatset](https://github.com/reail-iitd/Robot-task-planning/wiki/Creating-the-dataset)
 4. [Training your own models](https://github.com/reail-iitd/Robot-task-planning/wiki/Training-your-own-models)
+5. [Replicating the results in the paper](https://github.com/reail-iitd/Robot-task-planning/wiki/Replicating-results)
 
 
 ## Directory Structure
