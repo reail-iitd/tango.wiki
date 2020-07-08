@@ -1,4 +1,4 @@
-This page gives a tutorial on how to train the models mentioned in ToolNet and Tango papers.
+This page gives a tutorial on how to train the models mentioned in the Tango paper.
 
 **Prerequisite:** Follow the instructions on the [Environment Setup Page](https://github.com/reail-iitd/Robot-task-planning/wiki/Environment-Setup).
 
