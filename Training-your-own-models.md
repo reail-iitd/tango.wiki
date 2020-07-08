@@ -2,8 +2,7 @@ This page gives a tutorial on how to train the models mentioned in ToolNet and T
 
 **Prerequisite:** Follow the instructions on the [Environment Setup Page](https://github.com/reail-iitd/Robot-task-planning/wiki/Environment-Setup).
 
-**Pre-trained models:** All the trained models of ToolNet can be found [here](https://drive.google.com/open?id=1Kw65B55DehnteO1hwLUk0k1rWw2eCTl0).
-All the trained models of Tango can be found [here](https://drive.google.com/file/d/1nhhvoJqhktsoDnvgI0vO0kQizs-yV1tO/view?usp=sharing).
+**Pre-trained models:** All the trained models mentioned in the Tango paper can be found [here](https://drive.google.com/file/d/1nhhvoJqhktsoDnvgI0vO0kQizs-yV1tO/view?usp=sharing).
 
 ## Model Training 
 
