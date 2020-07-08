@@ -1,4 +1,5 @@
-This page explains how to replicate results in paper.
+This page explains how to replicate results in the Tango paper.
+
 
 ## Sample Commands
 
