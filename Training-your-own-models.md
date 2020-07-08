@@ -61,18 +61,3 @@ To train the ablated **"- GGCN"** model in **home** domain:
 ```
 python3 train.py home action Final_GGCN_Action train
 ```
-
-To find the action prediction accuracy of trained **"- GGCN"** model:
-```
-python3 train.py home action Final_GGCN_Action accuracy
-```
-
-To find the plan execution accuracy on Test Set of trained **"- GGCN"** model:
-```
-python3 train.py home action Final_GGCN_Action policy
-```
-
-To find the plan execution accuracy on GenTest Set of trained **"- GGCN"** model:
-```
-python3 train.py home action Final_GGCN_Action generalization
-```
