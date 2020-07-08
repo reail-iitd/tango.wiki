@@ -20,7 +20,7 @@ The web-interface can now be used to create a dataset, wherein all datapoints wo
 
 In order to familiarize the humans giving us the data for collection, a tutorial was constructed and is the first thing which is shown when the website is launched. These videos have been put in the `static/` folder in the repository. A sample video is shown below.
 
-[![Tutorial for Human Teachers](https://img.youtube.com/vi/1BBRPRDZeYA/0.jpg)](https://www.youtube.com/watch?v=1BBRPRDZeYA)
+[![Tutorial for Human Teachers](https://github.com/reail-iitd/Robot-task-planning/blob/master/figures/screenshot2.png)](https://www.youtube.com/watch?v=1BBRPRDZeYA)
 
 ## Dataset
 
