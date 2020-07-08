@@ -27,6 +27,7 @@ MODEL_NAME specifies the specific PyTorch model that you want to train. Look at 
 | **GGCN_Auto_Action**               | GGCN+Auto (Baseline)
 | **GGCN_Metric_Attn_Aseq_L_Auto_Cons_C_Action**                    | Tango
 | **Final_GGCN_Action**              | - GGCN
+| **Final_Metric_Action**            | - Metric
 | **Final_Attn_Action**              | - Goal-Conditioned Attn
 | **Final_Cons_Action**              | - Constraints
 | **Final_Auto_Action**              | - Autoregression
