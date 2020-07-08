@@ -1,4 +1,5 @@
 This page gives tutorial on how to create the dataset using the crowd-sourcing application.
+**Prerequisite:** Follow the instructions on the [Environment Setup Page](https://github.com/reail-iitd/Robot-task-planning/wiki/Environment-Setup).
 
 ## Setup Web Interface for Data Collection
 To execute the website that is needed for data collection, use the following command:
