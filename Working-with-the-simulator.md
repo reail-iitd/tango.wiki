@@ -150,6 +150,13 @@ $ python3
 >>> data = load_all_vectors(fname)
 >>> print(form_goal_vec(data, text))
 ```
+So for filename `numberbatch-en.txt` and new goal text "put milk in cupboard", use the following:
+```bash
+$ python3
+>>> from src.extract_vectors import *
+>>> data = load_all_vectors("numberbatch-en.txt")
+>>> print(form_goal_vec(data, "put milk in cupboard"))
+```
 
 ## Visualizing datapoints
 
