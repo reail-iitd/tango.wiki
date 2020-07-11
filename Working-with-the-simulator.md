@@ -139,7 +139,7 @@ To add a goal specification, create a goal file, say `jsons/home_goals/goal1_mil
 	],
 	"text": "Put the milk carton inside the fridge.",
 	"goal-objects": ["milk", "fridge"],
-        "goal-vector": [FLOAT LIST OF 300 LENGTH]
+        "goal-vector": [_float list of 300 size_]
 }
 ```
 
