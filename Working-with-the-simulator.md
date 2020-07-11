@@ -114,11 +114,11 @@ To add a new object to the scene, follow the steps below:
 	    "states": []	
 	},
 ```
-5. Add (ConceptNet Embedding)[https://conceptnet.s3.amazonaws.com/downloads/2019/numberbatch/numberbatch-en-19.08.txt.gz] of this object in `jsons/embeddings/conceptnet.vectors` and (FastText Embedding)[https://dl.fbaipublicfiles.com/fasttext/vectors-english/wiki-news-300d-1M.vec.zip] in `jsons/embeddings/fasttext.vectors`.
+5. Add [ConceptNet Embedding](https://conceptnet.s3.amazonaws.com/downloads/2019/numberbatch/numberbatch-en-19.08.txt.gz) of this object in `jsons/embeddings/conceptnet.vectors` and [FastText Embedding}(https://dl.fbaipublicfiles.com/fasttext/vectors-english/wiki-news-300d-1M.vec.zip) in `jsons/embeddings/fasttext.vectors`.
 
 ## Adding a goal specification
 
-To add a goal specification, create a goal file, say `jsons/home_goals/goal1_milk_fridge.json`. Specify the declarative goal predicates as a list. An example is shown below. The implementation of goal checking can be seen in the `checkGoal()` function in `src/utils.py`. The goal vector can be calculated as the average of the embeddings of all words in goal "text". For this, we use (ConceptNet Embeddings)[https://conceptnet.s3.amazonaws.com/downloads/2019/numberbatch/numberbatch-en-19.08.txt.gz].
+To add a goal specification, create a goal file, say `jsons/home_goals/goal1_milk_fridge.json`. Specify the declarative goal predicates as a list. An example is shown below. The implementation of goal checking can be seen in the `checkGoal()` function in `src/utils.py`. The goal vector can be calculated as the average of the embeddings of all words in goal "text". For this, we use [ConceptNet Embeddings](https://conceptnet.s3.amazonaws.com/downloads/2019/numberbatch/numberbatch-en-19.08.txt.gz).
 ```
 {
 	"goals":[
