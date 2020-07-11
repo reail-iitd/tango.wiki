@@ -55,7 +55,7 @@ The plan execution, when finished will close the simulator and save the datapoin
 ## Adding a new object in a scene
 
 To add a new object to the scene, follow the steps below:
-1. Create or download an object (OBJ) file and save it and corresponding material (MTL) texture file in `models/meshes/$OBJECT_NAME/`. For example, if you want to create an _apple_ object, create two new files `models/meshes/apple/10162_Apple_v01_l3.obj` and `models/meshes/apple/10162_Apple_v01_l3.mtl`. Make sure the linking of MTL file inside the OBJ file is relative and not absolute.
+1. Create or download an object (OBJ) file and save it and corresponding material (MTL) texture file in `models/meshes/$OBJECT_NAME/`. For example, if you want to create an _apple_ object, create two new files `models/meshes/apple/10162_Apple_v01_l3.obj` and `models/meshes/apple/10162_Apple_v01_l3.mtl`. Make sure the linking of MTL file inside the OBJ file is relative and not absolute. An example of online repository of 3D object are [Free3D](https://free3d.com) and [CGTrader](https://cgtrader.com).
 2. Create a Unified Robotic Description Format (URDF) file for the object. For example, if you want to create an _apple_ object, create a new file `models/urdf/apple.urdf`. The URDF file needs to specify contact, visual, geometric and collision details where you need to mention the path of the OBJ file and scale. The URDF file for the _apple_ object is shown below:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
