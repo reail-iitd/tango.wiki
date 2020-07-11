@@ -2,7 +2,7 @@ This page gives a tutorial on how to train the models mentioned in the Tango pap
 
 **Prerequisite:** Follow the instructions on the [Environment Setup Page](https://github.com/reail-iitd/Robot-task-planning/wiki/Environment-Setup).
 
-**Pre-trained models:** All the trained models mentioned in the Tango paper can be found [here](https://drive.google.com/file/d/1nhhvoJqhktsoDnvgI0vO0kQizs-yV1tO/view?usp=sharing).
+**Pre-trained models:** All the trained models mentioned in the Tango paper can be found [here](https://drive.google.com/file/d/1AJRrQ51pzO-tMauiM0aZK4DY-xpFp0mW/view?usp=sharing).
 
 ## Model Training 
 
