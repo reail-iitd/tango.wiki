@@ -118,7 +118,7 @@ To add a new object to the scene, follow the steps below:
 
 ## Adding a goal specification
 
-To add a goal specification, create a goal file, say `jsons/home_goals/goal1_milk_fridge.json`. Specify the declarative goal predicates as a list. An example is shown below. The implementation of goal checking can be seen in the `checkGoal()` function in `src/utils.py`. The goal vector can be calculated as the average of the embeddings of all words in goal "text". For this, we use [ConceptNet Embeddings](https://conceptnet.s3.amazonaws.com/downloads/2019/numberbatch/numberbatch-en-19.08.txt.gz).
+To add a goal specification, create a goal file, say `jsons/home_goals/goal1_milk_fridge.json`. Specify the declarative goal predicates as a list. An example is shown below. The implementation of goal checking can be seen in the `checkGoal()` function in `src/utils.py`. 
 ```
 {
 	"goals":[
@@ -141,6 +141,14 @@ To add a goal specification, create a goal file, say `jsons/home_goals/goal1_mil
 	"goal-objects": ["milk", "fridge"],
         "goal-vector": [float list of 300 size]
 }
+```
+
+The goal vector can be calculated as the average of the embeddings of all words in goal "text". For this, we use [ConceptNet Embeddings](https://conceptnet.s3.amazonaws.com/downloads/2019/numberbatch/numberbatch-en-19.08.txt.gz). To do this follow the steps below (here _fname_ is the file path for the extracted file and _text_ is the text for the new goal):
+```bash
+$ python3
+>>> from src.extract_vectors import *
+>>> data = load_all_vectors(fname)
+>>> print(form_goal_vec(data, text))
 ```
 
 ## Visualizing datapoints
