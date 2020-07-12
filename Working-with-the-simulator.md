@@ -148,14 +148,14 @@ The goal vector can be calculated as the average of the embeddings of all words 
 $ python3
 >>> from src.extract_vectors import *
 >>> data = load_all_vectors(fname)
->>> print(form_goal_vec(data, text))
+>>> form_goal_vec(data, text)
 ```
 So for the extracted file path `numberbatch-en.txt` and new goal text "put milk in cupboard", use the following:
 ```bash
 $ python3
 >>> from src.extract_vectors import *
 >>> data = load_all_vectors("numberbatch-en.txt")
->>> print(form_goal_vec(data, "put milk in cupboard"))
+>>> form_goal_vec(data, "put milk in cupboard")
 ```
 
 ## Visualizing datapoints
