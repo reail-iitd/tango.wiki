@@ -32,6 +32,7 @@ MODEL_NAME specifies the specific PyTorch model that you want to train. Look at 
 | **Final_Metric_Action**            | - Metric
 | **Final_Attn_Action**              | - Goal-Conditioned Attn
 | **Final_Cons_Action**              | - Constraints
+| **Final_C_Action**                 | - ConceptNet
 | **Final_Auto_Action**              | - Autoregression
 | **Final_Aseq_Action**              | - Temporal Action History
 | **Final_L_Action**                 | - Factored Likelihood
