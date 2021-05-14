@@ -39,6 +39,17 @@ This repository consists of the following wiki pages:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lUWU3rK1Gno/0.jpg)](https://www.youtube.com/watch?v=lUWU3rK1Gno)
 
+## Cite this work
+Paper available on <i>arxiv</i>: https://arxiv.org/abs/2105.04556.
+```
+@article{tuli2021tango,
+  title={TANGO: Commonsense Generalization in Predicting Tool Interactions for Mobile Manipulators},
+  author={Tuli, Shreshth and Bansal, Rajas and Paul, Rohan and Mausam},
+  journal={arXiv preprint arXiv:2105.04556},
+  year={2021}
+}
+```
+
 ## License
 
 BSD-2-Clause. 
