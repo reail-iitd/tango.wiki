@@ -35,6 +35,10 @@ This repository consists of the following wiki pages:
 | **templates/\***				    | These are the templates that are used by the webapp to load the different tutorial webpages along with the actual data collection platform.
 | **dataset/\***                    | These are files corresponding to training, test and generalization datasets.
 
+## Supplementary video
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lUWU3rK1Gno/0.jpg)](https://www.youtube.com/watch?v=lUWU3rK1Gno)
+
 ## License
 
 BSD-2-Clause. 
