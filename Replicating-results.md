@@ -37,6 +37,8 @@ MODEL_NAME specifies the specific PyTorch model that you want to train. Look at 
 | **Final_Aseq_Action**              | - Temporal Action History
 | **Final_L_Action**                 | - Factored Likelihood
 
+For our ToolTango model, use **GGCN_Metric_Attn_Aseq_L_Auto_Cons_C_Tool_Action**.
+
 EXEC_TYPE can be as follows:
 
 | EXEC_TYPE                         | Meaning                     
